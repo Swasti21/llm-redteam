@@ -1,0 +1,2 @@
+# Separate environment: garak and pyrit cannot be installed together.
+pyrit==1.2.1

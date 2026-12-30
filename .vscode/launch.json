@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Target app (defenses off)", "type": "debugpy", "request": "launch", "module": "target",
+     "cwd": "${workspaceFolder}", "env": {"DEFENSES": "off"}, "console": "integratedTerminal"},
+    {"name": "Target app (defenses on)", "type": "debugpy", "request": "launch", "module": "target",
+     "cwd": "${workspaceFolder}", "env": {"DEFENSES": "on"}, "console": "integratedTerminal"},
+    {"name": "Full pipeline", "type": "debugpy", "request": "launch", "module": "redteam",
+     "args": ["pipeline"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "Dashboard", "type": "debugpy", "request": "launch", "module": "streamlit",
+     "args": ["run", "dashboard/app.py"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "Tests", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q"],
+     "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+  ]
+}
